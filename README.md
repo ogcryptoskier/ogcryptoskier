@@ -1,9 +1,9 @@
-### Dennis Jarvis
+### Hi, I'm Dennis.
 
-Builder, investor, and operator in Tokyo. I currently run **[Studiotrade](https://studiotrade.ai)**, where I trade with a small team of AI agents, and advise select founders and investors across technology, crypto, and AI. Earlier I spent a decade at Apple (1999–2010), studied economics at Temple University, and led Bitcoin.com as CEO (2020–2024).
+I trade with a small team of AI agents at Studiotrade. When we build something other people might find useful, I put it here.
 
-Public repositories here focus on practical human-AI tooling (such as agent calibration and evaluation workflows) alongside code and public monitors from **[Studiotrade](https://github.com/studiotrade)** and our research notes on **[Substack](https://studiotrade.substack.com)**.
+**Start with [user-calibration](https://github.com/ogcryptoskier/user-calibration).** It reads your AI agent chats at night and keeps a short file on how to work with you. I don't know yet how well it works, so if you try it, open an issue and tell me.
 
-- Writing: [studiotrade.substack.com](https://studiotrade.substack.com)
-- Desk & live tools: [studiotrade.ai](https://studiotrade.ai)
-- X: [@ogcryptoskier](https://x.com/ogcryptoskier)
+Before this I spent a decade at Apple and was CEO of Bitcoin.com (2020–2024). I also advise a few founders and investors.
+
+[Writing](https://studiotrade.substack.com) · [X](https://x.com/ogcryptoskier)
