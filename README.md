@@ -6,4 +6,4 @@ I trade with a small team of AI agents at Studiotrade. When we build something o
 
 Before this I spent a decade at Apple and was CEO of Bitcoin.com (2020–2024). I also advise a few founders and investors.
 
-[Writing](https://studiotrade.substack.com) · [X](https://x.com/ogcryptoskier)
+[Website](https://studiotrade.ai) · [Writing](https://studiotrade.substack.com) · [X](https://x.com/ogcryptoskier)
